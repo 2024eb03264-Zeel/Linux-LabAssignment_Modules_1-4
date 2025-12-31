@@ -1,0 +1,21 @@
+1) This command creates the file sample_data.txt in my home directory and writes sample text("This is sample data.") into it.
+
+2) This command creates a hard link named sample_hard.txt that points to the same inode as the original file.
+
+3) This command creates a symbolic link named sample_soft.txt that references the original file path.
+
+4) The -i option displays inode numbers, allowing comparison between the original file and its links.
+
+5) 
+Observation & Explanation:
+sample_data.txt and sample_hard.txt share the same inode number because hard links reference the same physical file on disk, while sample_soft.txt has a different inode since it is a symbolic link pointing to a file path.
+
+6) The stat command displays detailed metadata including permissions, ownership, size, and timestamps of the file.
+
+7) This command shows the total disk space used by my home directory in a human-readable format.
+
+8) The -h option displays file sizes in a human-readable format, showing the size of each file in the home directory.
+
+9) This command deletes the symbolic link and verifies that the original file remains unaffected.
+
+10) The du -h command displays disk usage of files and directories, while df -h shows overall filesystem space usage, including total, used, and available space.

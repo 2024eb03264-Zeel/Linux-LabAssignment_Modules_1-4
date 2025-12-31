@@ -1,0 +1,19 @@
+1) This command creates a directory named documents inside my home directory.
+
+2) The cd command navigates into the documents directory, and touch creates an empty file named plan.txt.
+
+3) This command writes sample text("This file contains project planning notes.") into the plan.txt file.
+
+4) This command displays the file permissions, ownership, and size of plan.txt, confirming that my username(coder) owns the file.
+
+5) The cp command creates a duplicate of plan.txt named plan_copy.txt.
+
+6) This command renames the documents directory to project_documents.
+
+7) This command creates a subdirectory named "archive" inside the project_documents directory.
+
+8) This command moves plan_copy.txt from project_documents directory into the archive subdirectory of project_documents.
+
+9) The ls -R command lists all files and subdirectories recursively, showing the complete directory structure.
+
+10) This command displays the absolute path of plan_copy.txt.

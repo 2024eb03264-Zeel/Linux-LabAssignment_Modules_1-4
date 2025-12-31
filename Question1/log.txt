@@ -1,0 +1,6 @@
+system started
+admin logged in
+user ran commands
+user took screenshots
+user closed the system
+

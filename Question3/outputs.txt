@@ -1,0 +1,418 @@
+1)
+command:echo "This is sample data." > ~/sample_data.txt
+output:
+
+2)
+command:ln ~/sample_data.txt ~/sample_hard.txt
+output:
+
+3)
+command: ln -s ~/sample_data.txt ~/sample_soft.txt
+output:
+
+4)
+command: ls -li ~/sample_data.txt ~/sample_hard.txt ~/sample_soft.txt
+output:
+t ~/sample_soft.txt
+230803
+-rw-r
+--r-
+2
+coder
+230803
+-rw-
+r--
+r--
+2
+coder
+coder
+233344
+lrwxrwxrwx
+1
+coder
+coder 21 Dec
+21
+Dec 31
+Dec 31
+31
+20:52
+20:52
+/home/coder/sample_data.txt
+/home/coder/sample_hard.txt
+r/sample_data.txt
+coder 27
+20:56
+/home/coder/sample_soft.txt ->
+/home/code
+
+5)
+command: NA
+output:
+
+6)
+command: stat ~/sample_data.txt
+output:
+File:
+/home/coder/sample_data.txt
+Size:
+21
+Blocks: 2
+10 Block: 512
+regular file
+Device:
+200019h/2097177d
+Inode: 230803
+Links:
+2
+Access:
+(0644/-rw-r--r--)
+Uid: (1000/ coder)
+Gid:
+(1000/ coder)
+Access:
+2025-12-31 20:52:52.896023911 +0000
+Modify:
+2025-12-31
+20:52:52.896023911 +0000
+Change:
+2025-12-31
+20:54:54.932640560 +0000
+Birth:
+
+7)
+command: du -sh ~
+output:
+32M	/home/coder
+
+8)
+command: ls -lh ~
+output:
+total 33K
+-rw-r--r--
+1 coder
+coder
+drwxr-xr-x
+4 coder
+coder
+1.3K Dec
+31
+19:28
+2.txt
+4 Dec
+31
+19:13
+coursera
+drwxr-xr-x
+3 coder
+coder
+drwxrwxrwx
+2 nobody
+nogroup
+3 Jun
+26
+2023
+data
+6.0K
+Dec
+31
+20:11
+Desktop
+drwxr-xr-x
+2 root
+root
+6.0K
+Dec
+17
+04:28
+Desktop-ro
+drwxr-xr-x
+2 coder
+coder
+drwxr-xr-x
+2 coder
+coder
+drwxr-xr-x 
+2 coder
+coder
+drwxr-xr-x 
+2 coder
+coder
+-rw-r--r--
+1 coder
+coder
+-rw-r--r--
+1 coder
+coder
+drwxr-xr-x
+2 coder
+coder
+4 Jun 26
+2023
+Desktop.save
+2
+Dec
+31
+19:13
+Documents
+2 Dec
+31
+19:13
+Downloads
+13
+Jun
+26 2023
+install
+95
+Dec 31
+19:53
+log.txt
+96
+Dec
+31
+19:58
+log.txt.save
+2 Dec
+31
+19:13 Music
+drwxr-xr-x
+20 coder
+coder
+21 Jun 26
+2023
+node modules
+drwxr-xr-x
+9 coder
+coder
+20
+Jun 26
+2023 noVNC
+-rw-r--r--
+1 coder
+coder
+75 Jun 26
+2023 package.json
+-rw-r--r--
+1
+coder
+coder
+12K
+Jun 26
+2023
+package-lock.json
+drwxr-xr-x 
+2 coder
+coder
+drwxr-xr-x 
+3 coder
+coder
+drwxr-xr-x 
+2 coder
+coder
+-rw-r--r--
+2 coder
+coder
+-rw-r--r--
+2 coder
+coder
+lrwxrwxrwx
+1 coder
+coder
+.txt
+drwxr-xr-x
+2 coder
+coder
+-rw-r--r--
+1 coder
+coder
+drwxr-xr-x
+2 coder
+coder
+-rw-r--r--
+1 coder
+coder
+2 Dec
+31
+19:13
+Pictures
+4 Dec
+31
+20:23
+project_documents
+2 Dec
+31
+19:13
+Public
+21
+Dec
+31
+20:52
+sample_data.txt
+21
+Dec
+31
+20:52
+sample_hard.txt
+27
+Dec
+31
+20:56 sample_soft.txt ->
+/home/coder/sample_dat
+2 Dec
+31
+19:13
+Templates
+32
+Dec
+31
+19:33
+user info.txt
+2 Dec
+31
+19:13
+Videos
+60
+Dec
+31
+19:13
+wm.log
+-rwxr-xr-x
+1 coder
+coder
+308
+Jun
+26
+2023
+wm_startup.sh
+drwxr-xr-x
+2 coder
+coder
+2 Jun
+26
+2023
+workspace
+-rwxr-xr-x
+1 coder
+coder
+314
+Jun
+26
+2023
+wrapper_process.sh
+
+9)
+command: rm ~/sample_soft.txt
+output: 
+
+command: ls ~/sample_data.txt
+output:
+/home/coder/sample_data.txt
+
+10)
+command: du -h ~
+output:
+/home/coder/Templates
+512
+/home/coder/workspace
+512
+512
+512
+/home/coder/Pictures
+/home/coder/.mozilla/systemextensionsdev
+512
+/home/coder/.mozilla/firefox/Pending Pings
+2.0K
+512
+/home/coder/.mozilla/firefox/Crash Reports/events
+512
+/home/coder/.mozilla/firefox/Crash Reports
+51K
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/minidumps
+-12
+52K
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/datareporting/archived/2025
+512
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/datareporting/archived
+_pings
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/datareporting/glean/pending
+2.0K
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/datareporting/glean/db
+512
+512
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/datareporting/glean/tmp
+4.0K
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/datareporting/glean/events
+59K
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/datareporting/glean
+43K
+512
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/datareporting
+512
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/saved-telemetry-pings
+512
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/security_state
+1.0K
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/sessionstore-backups
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/crashes/events
+512
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/crashes
+512
+/home/coder/.mozilla/firefox/8tpvj4j4.default-release/bookmarkbackups /home/coder/.mozilla/firefox/8tpvj4j4.default-release/storage/permanent/chrome/id
+b/1451318868ntouromlalnodry--epcr.files
+512 /home/coder/.mozilla/firefox/8tpvj4j4.default-release/storage/permanent/chrome/id
+b/2918063365piupsah.files
+512 /home/coder/.mozilla/firefox/8tpvj4j4.default-release/storage/permanent/chrome/id
+b/3870112724rsegmnoittet-es.files
+512 /home/coder/.mozilla/firefox/8tpvj4j4.default-release/storage/permanent/chrome/id
+b/2823318777ntouromlalnodry--naod.files
+
+command: df -h
+output:
+Filesystem
+Size
+Used
+Avail Use% Mounted on
+dockerPool/34c650dba4c60fe24f858694825b83fd61190615815fcc69ddad08a19d79a096
+13G 3.7G 9.3G
+29% /
+tmpfs
+64M
+0 64M
+0% /dev
+shm
+64M
+0 64M
+0% /dev/shm
+dockerPool
+254G
+6.7G
+247G
+3% /etc/hosts
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/workspaces/dossyahwnhcv/volumes/DBYYRL
+a/files
+8.0Ε
+94T
+8.0Ε
+1% /home/coder/Desktop
+fs-096477e837a108781.efs.us-east-1.amazonaws.com:/templates/iTq0PTcr/v1/files
+8.ΘΕ
+94T
+8.0Ε
+1% /home/coder/Desktop-го
+devtmpfs
+125G
+0 125G
+0% /dev/tty
+tmpfs
+125G
+0
+125G
+0% /proc/acpi
+tmpfs
+125G
+0
+125G
+0% /proc/scsi
+tmpfs
+125G
+0 125G
+0% /sys/firmware

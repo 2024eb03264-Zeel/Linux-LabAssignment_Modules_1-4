@@ -1,0 +1,50 @@
+1) 
+command: mkdir ~/documents
+output: 
+
+2)
+Command: cd ~/documents
+output: 
+
+command: touch plan.txt
+output:
+
+3) 
+command: echo "This file contains project planning notes." > plan.txt
+output:
+
+4)
+command: ls -l plan.txt
+output:
+-rw-r--r-- 1 coder coder 43 Dec 31 20:14 plan.txt
+
+5)
+command: cp plan.txt plan_copy.txt
+output:
+
+6) 
+command: mv documents project_documents
+output:
+
+7) 
+command: mkdir ~/project_documents/archive
+output:
+
+8) 
+command: mv ~/project_documents/plan_copy.txt ~/project_documents/archive/
+output:
+
+9) 
+command: ls -R ~/project_documents
+output:
+/home/coder/project_documents:
+archive plan.txt
+
+/home/coder/project_documents/archive: 
+plan_copy.txt
+
+10) 
+command: realpath ~/project_documents/archive/plan_copy.txt
+output:
+
+

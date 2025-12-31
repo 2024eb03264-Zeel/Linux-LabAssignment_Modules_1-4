@@ -1,0 +1,21 @@
+1) echo "This is sample data for link testing." > ~/sample_data.txt
+
+2) ln ~/sample_data.txt ~/sample_hard.txt
+
+3) ln -s ~/sample_data.txt ~/sample_soft.txt
+
+4) ls -li ~/sample_data.txt ~/sample_hard.txt ~/sample_soft.txt
+
+5) NA
+
+6) stat ~/sample_data.txt
+
+7) du -sh ~
+
+8)ls -lh ~
+
+9) rm ~/sample_soft.txt
+   ls ~/sample_data.txt
+
+10) du -h ~
+    df -h

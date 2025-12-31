@@ -1,0 +1,22 @@
+1) This command displays how long the system has been running since the last boot.
+
+2) This command lists all processes currently running under my user account(coder).
+
+3) The top command shows real-time process information and allows identification of the process using the highest CPU among my running processes.
+
+4) The sleep command was started in the background, and jobs confirms that the background process is running.
+
+5) The renice command changes the priority (niceness) of a running process, and the updated priority is verified using ps.
+
+6) This command displays system memory usage in a human-readable format.
+
+7) The df -h command shows disk space usage for the filesystem where my home directory is located.
+
+8) This command displays the name of the shell currently being used.
+
+9) This command redirects detailed system information into a file named system_report.txt.
+
+10) Tried ncdu command to visualize disk usage interactively, but it is not installed on this system.
+
+command: du -h ~ | sort -h | tail -n 20
+This command lists disk usage of files and directories in human-readable format, sorts them by size, and shows the 20 largest entries as a textual alternative to ncdu.

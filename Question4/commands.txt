@@ -1,0 +1,23 @@
+1) uptime
+
+2) ps -u $coder
+
+3) top -u $USER
+
+4) sleep 300 &
+   jobs
+
+5) ps -o pid,ni,cmd -u $USER
+   renice 5 -p 1
+   ps -o pid,ni,cmd -p 1
+
+6) free -h
+
+7) df -h ~
+
+8)echo $SHELL
+
+9) uname -a > system_report.txt
+
+10) ncdu ~
+    du -h ~ | sort -h | tail -n 20

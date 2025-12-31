@@ -1,0 +1,14 @@
+1) whoami
+   groups
+2) pwd
+   ls -l
+3) echo "Linux user environment verified" > user_info.txt
+4) wc -c user_info.txt
+5) man mkdir
+   mkdir --help
+6) ls ~
+7) nano log.txt
+   grep "admin" log.txt
+8) uname -r
+9) ping www.google.com
+10) uptime
